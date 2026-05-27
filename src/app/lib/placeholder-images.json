@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-luxor",
+      "description": "Luxor Temple at sunset with golden light",
+      "imageUrl": "https://picsum.photos/seed/luxor/1200/800",
+      "imageHint": "Luxor Temple Egypt"
+    },
+    {
+      "id": "hotel-aswan",
+      "description": "Historical luxury hotel in Aswan overlooking the Nile",
+      "imageUrl": "https://picsum.photos/seed/aswan-hotel/800/600",
+      "imageHint": "Old Cataract Hotel Aswan"
+    },
+    {
+      "id": "hotel-cairo",
+      "description": "Modern luxury suite with Pyramids view",
+      "imageUrl": "https://picsum.photos/seed/cairo-pyramids/800/600",
+      "imageHint": "Pyramids view hotel"
+    },
+    {
+      "id": "experience-desert",
+      "description": "Starlit dinner in the Egyptian desert",
+      "imageUrl": "https://picsum.photos/seed/desert-dinner/600/400",
+      "imageHint": "Egyptian desert safari dinner"
+    },
+    {
+      "id": "experience-nile",
+      "description": "Traditional Felucca sailing on the Nile in Cairo",
+      "imageUrl": "https://picsum.photos/seed/nile-felucca/600/400",
+      "imageHint": "Nile Felucca sailing"
+    },
+    {
+      "id": "hotel-alexandria",
+      "description": "Grand Mediterranean hotel facade in Alexandria",
+      "imageUrl": "https://picsum.photos/seed/alex-hotel/800/600",
+      "imageHint": "Alexandria Egypt architecture"
+    }
+  ]
+}
